@@ -1,12 +1,12 @@
 ﻿<div dir="rtl" align="right">
 
-# ❓ لعبة اسألني (Asalni) — الإصدار الرسمي v1.0.0
+# ❓ لعبة اسألني (Asalni) — الإصدار الرسمي v1.1.0
 
 لعبة أسئلة ثقافية وتنافسية عربية سريعة وممتعة مع أصدقائك — غرف مباشرة، تحديات يومية، وتخصيص كامل لحسابك بدون إعلانات مزعجة.
 
 ## 📥 التحميل واللعب المباشر
 
-- **تحميل للأندرويد (APK):** [اضغط هنا لتحميل أحدث إصدار](https://github.com/Fayez-Asmar-prog/asalni-game/releases/latest/download/asalni-v1.0.0.apk)
+- **تحميل للأندرويد (APK):** [اضغط هنا لتحميل أحدث إصدار](https://github.com/Fayez-Asmar-prog/asalni-game/releases/latest/download/asalni-v1.1.0.apk)
 - **العب مباشرة من المتصفح:** [https://fayez-asmar-prog.github.io/asalni-game/](https://fayez-asmar-prog.github.io/asalni-game/)
 - **المنصة الرسمية للتطبيقات:** [أسمر للتطبيقات](https://fayez-asmar-prog.github.io/apps/)
 
@@ -24,3 +24,4 @@
 تطوير: **فايز أسمر (Fayez Asmar)** • جميع الحقوق محفوظة © 2026
 
 </div>
+
