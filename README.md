@@ -1,12 +1,12 @@
 ﻿<div dir="rtl" align="right">
 
-# ❓ لعبة أنت قدها — الإصدار الرسمي v1.3.9
+# ❓ لعبة أنت قدها — الإصدار الرسمي v1.4.0
 
 لعبة أسئلة ثقافية وتنافسية عربية سريعة وممتعة مع أصدقائك — غرف مباشرة، ألعاب مصغّرة، تحديات يومية، وتخصيص كامل لحسابك بدون إعلانات مزعجة.
 
 ## 📥 التحميل واللعب المباشر
 
-- **تحميل للأندرويد (APK v1.3.9):** [اضغط هنا لتحميل أحدث إصدار (asalni-v1.3.9.apk)](https://github.com/Fayez-Asmar-prog/asalni-game/releases/download/v1.3.9/asalni-v1.3.9.apk)
+- **تحميل للأندرويد (APK v1.4.0):** [اضغط هنا لتحميل أحدث إصدار (asalni-v1.4.0.apk)](https://github.com/Fayez-Asmar-prog/asalni-game/releases/download/v1.4.0/asalni-v1.4.0.apk)
 - **جميع الإصدارات:** [صفحة الإصدارات على GitHub](https://github.com/Fayez-Asmar-prog/asalni-game/releases/latest)
 - **العب مباشرة من المتصفح:** [https://fayez-asmar-prog.github.io/asalni-game/](https://fayez-asmar-prog.github.io/asalni-game/)
 - **المنصة الرسمية للتطبيقات:** [أسمر للتطبيقات](https://fayez-asmar-prog.github.io/apps/)
