@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/asalni-game/sw.js', { scope: '/asalni-game/' })})}
